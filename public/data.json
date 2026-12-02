@@ -1,0 +1,95 @@
+{
+  "personal": {
+    "name": "Garv Sarda",
+    "tagline": "I don't just analyze data, I make it speak.",
+    "title": "Data Science Fresher",
+    "resumeUrl": "/resume.pdf"
+  },
+  "skills": [
+    {"name": "Python", "level": 90, "icon": "🐍"},
+    {"name": "Pandas", "level": 85, "icon": "🐼"},
+    {"name": "NumPy", "level": 80, "icon": "🔢"},
+    {"name": "Scikit-Learn", "level": 75, "icon": "🤖"},
+    {"name": "TensorFlow", "level": 70, "icon": "🧠"},
+    {"name": "Streamlit", "level": 85, "icon": "📊"},
+    {"name": "SQL", "level": 80, "icon": "🗃️"},
+    {"name": "Git", "level": 85, "icon": "📝"},
+    {"name": "Docker", "level": 60, "icon": "🐳"},
+    {"name": "AWS", "level": 50, "icon": "☁️"}
+  ],
+  "featuredProject": {
+    "name": "MoodBeats",
+    "description": "An AI-powered music recommendation system that analyzes your emotional state through facial recognition and suggests personalized playlists to enhance your mood.",
+    "techStack": ["Python", "TensorFlow", "OpenCV", "Spotify API", "Flask"],
+    "github": "https://github.com/Garv1418/MoodBeats",
+    "liveDemo": "#",
+    "image": "https://images.pexels.com/photos/167092/pexels-photo-167092.jpeg?auto=compress&cs=tinysrgb&w=800"
+  },
+  "projects": [
+    {
+      "name": "MoodBeats",
+      "description": "AI-powered music recommendation based on emotion detection",
+      "techStack": ["Python", "TensorFlow", "OpenCV", "Spotify API"],
+      "github": "https://github.com/Garv1418/MoodBeats",
+      "liveDemo": "#",
+      "image": "https://images.pexels.com/photos/167092/pexels-photo-167092.jpeg?auto=compress&cs=tinysrgb&w=600"
+    },
+    {
+      "name": "ChatBox",
+      "description": "Intelligent chatbot with natural language processing capabilities",
+      "techStack": ["Python", "NLTK", "Flask", "JavaScript"],
+      "github": "https://github.com/Garv1418/ChatBox",
+      "liveDemo": "#",
+      "image": "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&w=600"
+    },
+    {
+      "name": "Text-to-Image Generator",
+      "description": "Deep learning model that generates images from text descriptions",
+      "techStack": ["Python", "PyTorch", "CLIP", "Streamlit"],
+      "github": "https://github.com/Garv1418/Text2Image",
+      "liveDemo": "#",
+      "image": "https://images.pexels.com/photos/8849295/pexels-photo-8849295.jpeg?auto=compress&cs=tinysrgb&w=600"
+    },
+    {
+      "name": "Hungama Game",
+      "description": "Interactive word guessing game with dynamic difficulty adjustment",
+      "techStack": ["Python", "Tkinter", "SQLite"],
+      "github": "https://github.com/Garv1418/Hangman/tree/main",
+      "liveDemo": "#",
+      "image": "https://images.pexels.com/photos/163064/play-stone-network-networked-interactive-163064.jpeg?auto=compress&cs=tinysrgb&w=600"
+    },
+    {
+      "name": "Breast Cancer ML",
+      "description": "Machine learning model for early breast cancer detection",
+      "techStack": ["Python", "Scikit-Learn", "Pandas", "Matplotlib"],
+      "github": "https://github.com/Garv1418/BreastCancerML",
+      "liveDemo": "#",
+      "image": "https://images.pexels.com/photos/356056/pexels-photo-356056.jpeg?auto=compress&cs=tinysrgb&w=600"
+    }
+  ],
+  "blogs": [
+    {
+      "title": "The Future of AI in Healthcare",
+      "excerpt": "Exploring how artificial intelligence is revolutionizing medical diagnosis and treatment",
+      "link": "#",
+      "date": "2024-01-15"
+    },
+    {
+      "title": "Data Visualization Best Practices",
+      "excerpt": "Creating compelling visual stories from complex datasets",
+      "link": "#",
+      "date": "2024-01-10"
+    },
+    {
+      "title": "Machine Learning for Beginners",
+      "excerpt": "A comprehensive guide to getting started with ML algorithms",
+      "link": "#",
+      "date": "2024-01-05"
+    }
+  ],
+  "contact": {
+    "email": "garvsarda975@gmail.com",
+    "linkedin": "https://www.linkedin.com/feed/?trk=guest_homepage-basic_google-one-tap-submit",
+    "github": "https://github.com/Garv1418/Hangman/tree/main"
+  }
+}

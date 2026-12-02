@@ -1,0 +1,161 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ultra-smooth cursor system - All older implementations removed */
+* {
+  cursor: none !important;
+}
+
+body {
+  cursor: none !important;
+  overflow-x: hidden;
+}
+
+/* Ultra-smooth cursor performance optimizations */
+.cursor-ultra-smooth {
+  /* Hardware acceleration */
+  will-change: transform;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+  -moz-transform: translateZ(0);
+  -ms-transform: translateZ(0);
+  
+  /* Smooth rendering */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  /* Prevent layout shifts and optimize performance */
+  contain: layout style paint;
+  
+  /* GPU acceleration */
+  transform-style: preserve-3d;
+  perspective: 1000px;
+  
+  /* Smooth transitions for any remaining properties */
+  transition: opacity 0.1s ease-out, filter 0.1s ease-out, transform 0.1s ease-out;
+}
+
+/* Enhanced cursor click effects */
+.cursor-click-active {
+  animation: cursorClick 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@keyframes cursorClick {
+  0% { 
+    transform: scale(1) translateZ(0); 
+    filter: brightness(1) drop-shadow(0 0 12px rgba(15, 95, 217, 0.8));
+  }
+  50% { 
+    transform: scale(0.8) translateZ(0); 
+    filter: brightness(1.4) drop-shadow(0 0 20px rgba(15, 95, 217, 0.9));
+  }
+  100% { 
+    transform: scale(1) translateZ(0); 
+    filter: brightness(1) drop-shadow(0 0 12px rgba(15, 95, 217, 0.8));
+  }
+}
+
+/* Click ring animation */
+.cursor-click-ring {
+  animation: clickRing 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@keyframes clickRing {
+  0% { 
+    transform: scale(0.5) translateZ(0); 
+    opacity: 0.8;
+  }
+  100% { 
+    transform: scale(1.2) translateZ(0); 
+    opacity: 0;
+  }
+}
+
+/* Cursor container optimizations */
+.cursor-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  isolation: isolate;
+}
+
+/* Ultra-smooth cursor animations */
+@keyframes cursorFadeIn {
+  0% { 
+    opacity: 0; 
+    transform: scale(0.8) translateZ(0); 
+  }
+  100% { 
+    opacity: 1; 
+    transform: scale(1) translateZ(0); 
+  }
+}
+
+@keyframes cursorGlow {
+  0%, 100% { 
+    filter: brightness(1) drop-shadow(0 0 8px rgba(15, 95, 217, 0.6));
+  }
+  50% { 
+    filter: brightness(1.2) drop-shadow(0 0 12px rgba(15, 95, 217, 0.8));
+  }
+}
+
+.cursor-fade-in {
+  animation: cursorFadeIn 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.cursor-glow {
+  animation: cursorGlow 2s ease-in-out infinite;
+}
+
+/* Performance optimizations for cursor elements */
+.cursor-element {
+  /* Force hardware acceleration */
+  transform: translate3d(0, 0, 0);
+  
+  /* Optimize for animations */
+  will-change: transform;
+  
+  /* Prevent text selection */
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+/* Smooth cursor trail effect */
+.cursor-trail {
+  /* Subtle trail effect */
+  filter: blur(0.5px);
+  opacity: 0.8;
+  
+  /* Smooth movement */
+  transition: transform 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* High-performance cursor states */
+.cursor-hover {
+  transform: scale(1.1) translateZ(0);
+  filter: brightness(1.3) drop-shadow(0 0 15px rgba(15, 95, 217, 0.9));
+}
+
+.cursor-active {
+  transform: scale(0.95) translateZ(0);
+  filter: brightness(0.8) drop-shadow(0 0 6px rgba(15, 95, 217, 0.7));
+}
+
+/* Enhanced cursor interactions */
+.cursor-interactive {
+  transition: all 0.15s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.cursor-interactive:hover {
+  transform: scale(1.05) translateZ(0);
+  filter: brightness(1.2) drop-shadow(0 0 18px rgba(15, 95, 217, 0.9));
+}
